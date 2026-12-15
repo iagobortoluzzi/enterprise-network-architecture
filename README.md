@@ -89,18 +89,22 @@ Rota da Filial (`172.16.2.0/26`) aprendida dinamicamente via OSPF no `R1-MATRIZ`
 ## 📂 Estrutura do Repositório
 
 ```text
-├── configs/                 # Arquivos running-config exportados de cada dispositivo
+├── configs/                           # Arquivos running-config exportados e roteiro CLI
+│   ├── comandos.md                    # Passo a passo de comandos IOS por dispositivo
 │   ├── R1-MATRIZ.txt
 │   ├── R2-FILIAL.txt
 │   ├── R3-ISP.txt
 │   ├── SW1-MATRIZ.txt
 │   └── SW2-FILIAL.txt
-├── docs/                    # Diagrama e evidências de testes
+├── docs/                              # Diagrama e evidências de testes
 │   ├── topologia.png
-│   ├── validacao-dhcp-web.png
-│   ├── validacao-acl.png
-│   └── validacao-nat-ospf.png
-├── topology/                # Arquivo fonte do Cisco Packet Tracer
+│   ├── validacao-dhcp-filial.png
+│   ├── validacao-web-intranet.png
+│   ├── validacao-acl-bloqueio-rh.png
+│   ├── validacao-acl-acesso-ti.png
+│   ├── validacao-nat-ospf.png
+│   └── acesso-portalexterno.png
+├── topology/                          # Arquivo fonte do Cisco Packet Tracer
 │   └── empresa-enterprise.pkt
 └── README.md
 ```
@@ -110,3 +114,4 @@ Rota da Filial (`172.16.2.0/26`) aprendida dinamicamente via OSPF no `R1-MATRIZ`
 1. Faça o download do arquivo `topology/empresa-enterprise.pkt`.
 2. Abra o arquivo utilizando o **Cisco Packet Tracer** (versão 8.2 ou superior).
 3. Aguarde a convergência do Spanning Tree e do OSPF (ou utilize o atalho `Alt + D` para avançar o tempo de simulação).
+4. Caso deseje replicar a configuração do zero em um laboratório limpo, utilize o guia completo em [configs/comandos.md](configs/comandos.md).
